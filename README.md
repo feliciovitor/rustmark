@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Rustmark logo" width="220" />
+</p>
+
 # rustmark
 
 Make any website AI-agent-readable: generates `/llms.txt`, `/llms-ctx.txt` and clean markdown for every page.
